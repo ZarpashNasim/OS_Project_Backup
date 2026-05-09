@@ -1,0 +1,11 @@
+# requirements.txt — Chrono Rift
+#
+# List any EXTRA apt packages your code needs beyond the Dockerfile defaults.
+# Leave blank (or with comments only) if nothing extra is required.
+#
+# Already installed by the Dockerfile (do NOT repeat):
+#   build-essential   cmake   gdb
+#   libsfml-dev       libsdl2-dev   libglfw3-dev   libncurses-dev
+#
+# Our implementation uses ncurses, which is already in the Dockerfile,
+# so this file is intentionally empty.
